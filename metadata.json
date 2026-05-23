@@ -1,0 +1,6 @@
+{
+  "name": "Manoj Nandini Dairy",
+  "description": "Dairy Management Platform for Delivery Scheduling, Ledgers, Subscriptions, Billing, and Multi-language support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
